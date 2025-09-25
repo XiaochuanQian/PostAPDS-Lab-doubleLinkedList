@@ -49,6 +49,10 @@ public class DLList<T> {
         return null;
     }
 
+    public T get(int index) {
+        return null;
+    }
+
     public int size() {
         // your implementation here
         return 0;
