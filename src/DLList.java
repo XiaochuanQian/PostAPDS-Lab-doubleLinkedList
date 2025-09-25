@@ -35,7 +35,7 @@ public class DLList<T> {
         return null;
     }
     
-    public T getLast(T x) {
+    public T getLast() {
         // your implementation here
         return null;
     }
