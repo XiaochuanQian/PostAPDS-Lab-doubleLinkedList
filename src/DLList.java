@@ -1,5 +1,3 @@
-package src;
-
 public class DLList<T> {
     // Node class
     static private class Node<T> {
